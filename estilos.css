@@ -1,0 +1,79 @@
+/* Configuración de la página */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f4f8;
+    margin: 0;
+    color: #333;
+}
+
+/* Encabezado con los azules del logo */
+header {
+    background: linear-gradient(to right, #003d5b, #007bb5);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header img {
+    max-width: 250px;
+    margin-bottom: 10px;
+}
+
+/* Navegación horizontal */
+nav {
+    background-color: #222;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #4db8ff;
+}
+
+/* Cuerpo central */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+    color: #005682;
+    border-bottom: 2px solid #007bb5;
+}
+
+/* Listas con estilo */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ddd;
+    margin-top: 20px;
+}
